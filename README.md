@@ -42,6 +42,7 @@ A `env.json` file is expected in the `./app/` directory. The `env.json` file fol
 Notes:
 - The `sql_cert` may not be applicable to your MySQL setup and could be removed, although the `./app/resources/db.php` file will need to be edited
 - Currently `hostname` and `environment` aren't really being used for anything
+- Add `"display": "standalone"` to `site.webmanifest` for PWA-like standalone mode, as well as remove comments in `./app/partials/general/header.php`
 
 ---
 

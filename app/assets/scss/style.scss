@@ -1,7 +1,7 @@
-@use 'foundations/reset';
-@use 'foundations/fonts';
-@use 'foundations/global';
-@use 'foundations/typography';
-@use 'foundations/helpers';
+@import 'foundations/reset';
+@import 'foundations/fonts';
+@import 'foundations/global';
+@import 'foundations/typography';
+@import 'foundations/helpers';
 
-@use 'animations';
+@import 'animations';

@@ -1,7 +1,8 @@
 env.json
+app/env.json
+
 app/composer.phar
 app/vendor/
-app/env.json
 
 # General
 .DS_Store
